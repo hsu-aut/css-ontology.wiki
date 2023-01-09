@@ -1,10 +1,19 @@
 This page contains a copy of the definitions of all model elements according to the Plattform Industrie 4.0 CSS Whitepaper.
 
 # Table of Contents
-- [Capability](https://github.com/hsu-aut/css-ontology/wiki/definitions#Capbility)
+- [Capability](https://github.com/hsu-aut/css-ontology/wiki/definitions#Capability)
 - [Property](https://github.com/hsu-aut/css-ontology/wiki/definitions#Property)
-- [CapabilityConstraint](https://github.com/hsu-aut/css-ontology/wiki/definitions#CabalityConstraint)
-
+- [CapabilityConstraint](https://github.com/hsu-aut/css-ontology/wiki/definitions#CapabilityConstraint)
+- [Service](https://github.com/hsu-aut/css-ontology/wiki/definitions#Service)
+- [ServiceRequester](https://github.com/hsu-aut/css-ontology/wiki/definitions#ServiceRequester)
+- [ServiceProvider](https://github.com/hsu-aut/css-ontology/wiki/definitions#ServiceProvider)
+- [ServiceOffer](https://github.com/hsu-aut/css-ontology/wiki/definitions#ServiceOffer)
+- [Skill](https://github.com/hsu-aut/css-ontology/wiki/definitions#Skill)
+- [SkillInterface](https://github.com/hsu-aut/css-ontology/wiki/definitions#SkillInterface)
+- [SkillParameter](https://github.com/hsu-aut/css-ontology/wiki/definitions#SkillParameter)
+- [Process](https://github.com/hsu-aut/css-ontology/wiki/definitions#Process)
+- [Resource](https://github.com/hsu-aut/css-ontology/wiki/definitions#Resource)
+- [Product](https://github.com/hsu-aut/css-ontology/wiki/definitions#Product)
 
 ***
 
